@@ -3,9 +3,8 @@ import ReactDOM from 'react-dom/client'
 import { HelmetProvider } from 'react-helmet-async'
 import { BrowserRouter, Routes, Route, Navigate, useLocation } from 'react-router-dom'
 import App from './App'
+import AnalyticsTracker from './components/AnalyticsTracker'
 import CookieBanner from './components/CookieBanner'
-import { useUtmParams } from './hooks/useUtmParams'
-import { trackPageView } from './lib/tracking'
 import { DEFAULT_LANG, ROUTES, canonicalPath, homePath, isLang, pathSegments } from './lib/lang'
 import './i18n'
 import './index.css'
@@ -109,26 +108,6 @@ function AppRoutes() {
   )
 }
 
-// SPA analytics: keeps the session UTM in sync with the URL and sends GA4
-// page_view on client-side route changes (the initial load is already tracked
-// automatically by gtag.js loaded in index.html).
-function AnalyticsSync() {
-  const location = useLocation()
-  const isFirstRender = useRef(true)
-
-  useUtmParams()
-
-  useEffect(() => {
-    if (isFirstRender.current) {
-      isFirstRender.current = false
-      return
-    }
-    trackPageView(location.pathname + location.search)
-  }, [location.pathname, location.search])
-
-  return null
-}
-
 // dist/seo/*.html inclou el <head> de cada ruta prerenderitzat per als crawlers
 // que no executen JS. React 19 torna a muntar aquestes mateixes etiquetes, així
 // que traiem les prerenderitzades abans de renderitzar per no duplicar-les.
@@ -139,7 +118,7 @@ ReactDOM.createRoot(document.getElementById('root')!).render(
     <HelmetProvider>
       <BrowserRouter>
         <ScrollManager />
-        <AnalyticsSync />
+        <AnalyticsTracker />
         <CookieBanner />
         <AppRoutes />
       </BrowserRouter>

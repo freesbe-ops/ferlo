@@ -78,11 +78,34 @@ const CAMPAIGN_KEYS = [
 
 /* ------------------------------- gtag helper ------------------------------- */
 
-// Minimal typed wrapper around the global gtag loaded in index.html.
+interface DataLayerWindow {
+  gtag?: (...a: unknown[]) => void
+  dataLayer?: unknown[]
+}
+
+/**
+ * Minimal typed wrapper around the global gtag loaded in index.html.
+ *
+ * The site runs Google Tag Manager (not gtag.js/GA4 directly), and GTM does not
+ * turn `gtag('event', …)` commands into dataLayer events. So every event is
+ * also pushed as a plain `{ event, ...params }` object, which is what GTM
+ * triggers on (Custom Event = whatsapp_click / enviar_pressupost / …).
+ */
 export function gtag(...args: unknown[]) {
-  const fn = (window as unknown as { gtag?: (...a: unknown[]) => void }).gtag
-  if (typeof fn === 'function') {
-    fn(...args)
+  if (typeof window === 'undefined') return
+  const w = window as unknown as DataLayerWindow
+  w.dataLayer = w.dataLayer || []
+
+  if (typeof w.gtag === 'function') {
+    // Keeps working with gtag.js or any stub that already feeds the dataLayer.
+    w.gtag(...args)
+  } else {
+    w.dataLayer.push(args)
+  }
+
+  if (args[0] === 'event' && typeof args[1] === 'string') {
+    const params = (args[2] as Record<string, unknown> | undefined) ?? {}
+    w.dataLayer.push({ event: args[1], ...params })
   }
 }
 
@@ -306,14 +329,4 @@ export function trackCallClick(label = 'phone') {
   if (t.googleAds) {
     gtag('event', 'google_ads_call_click', { ...params, google_ads_attributed: true })
   }
-}
-
-/** Send a GA4 page_view for client-side (SPA) route changes. */
-export function trackPageView(path: string) {
-  if (typeof window === 'undefined') return
-  gtag('event', 'page_view', {
-    page_location: window.location.origin + path,
-    page_path: path,
-    page_title: window.document.title,
-  })
 }
