@@ -5,11 +5,11 @@
     "badge": "Tordera · Corredor Girona-Barcelona",
     "title": "Obras que",
     "subtitle": "transforman espacios.",
-    "description": "Especialistas en reformas integrales, cocinas y baños en Tordera, Blanes, Lloret y alrededores. Un solo interlocutor, plazos cumplidos y presupuesto cerrado.",
+    "description": "Especialistas en reformas integrales, cocinas y baños en Tordera, Blanes, Lloret y alrededores. Un solo interlocutor, plazos cumplidos y presupuesto transparente.",
     "cta": "Pedir presupuesto gratuito",
     "secondary_cta": "Ver servicios",
     "stars_label": "Clientes en Tordera, Blanes y Lloret",
-    "badge_title": "Presupuesto cerrado",
+    "badge_title": "Presupuesto transparente",
     "badge_sub": "Sin sorpresas",
     "image_alt": "Equipo de FERLO realizando una reforma en Tordera",
     "note": "Primera visita sin compromiso",
@@ -25,7 +25,7 @@
     "pressupost_cta": "Pide presupuesto"
   },
   "carousel": [
-    "PRESUPUESTO CERRADO",
+    "PRESUPUESTO TRANSPARENTE",
     "UN ÚNICO INTERLOCUTOR",
     "PLAZOS CUMPLIDOS",
     "ACABADOS DE CALIDAD"
@@ -79,7 +79,7 @@
     "title": "SOBRE NOSOTROS",
     "heading": "Hola, somos<br /><em>FERLO.</em>",
     "p1": "Somos una empresa de construcción y reformas con base en Tordera. Ejecutamos proyectos integrales en el corredor Girona-Barcelona: desde un baño que se ha quedado antiguo hasta una vivienda unifamiliar completa.",
-    "p2": "Cada obra tiene un responsable que conoce el proyecto de principio a fin. Eso significa una sola persona a la que preguntar, un presupuesto cerrado por partidas y un cronograma que se cumple.",
+    "p2": "Cada obra tiene un responsable que conoce el proyecto de principio a fin. Eso significa una sola persona a la que preguntar, un presupuesto transparente por partidas y un cronograma que se cumple.",
     "stats": [
       {
         "num": "+10",
@@ -104,7 +104,7 @@
     "heading": "Por qué confiar en <em>FERLO</em>",
     "items": [
       {
-        "title": "Presupuesto cerrado",
+        "title": "Presupuesto transparente",
         "desc": "Sin sobresaltos ni costes ocultos. Lo que presupuestamos es lo que pagas, detallado partida por partida."
       },
       {
@@ -152,7 +152,7 @@
       },
       {
         "q": "¿El presupuesto incluye todos los gremios y materiales?",
-        "a": "Sí, nuestros presupuestos son cerrados y globales. Incluyen la mano de obra de todos los gremios (albañilería, fontanería, electricidad, pintura) y el suministro de los materiales acordados, sin sorpresas."
+        "a": "Sí, nuestros presupuestos son transparentes y globales. Incluyen la mano de obra de todos los gremios (albañilería, fontanería, electricidad, pintura) y el suministro de los materiales acordados, sin sorpresas."
       },
       {
         "q": "¿Necesito permisos o licencia de obras en Tordera o Blanes?",
@@ -202,7 +202,7 @@
     "meta_title": "Reformas Integrales en Tordera, Blanes y Lloret | FERLO",
     "meta_description": "Transformamos tu piso o casa con un único interlocutor. Reformas integrales en el corredor Girona-Barcelona. Pide tu presupuesto gratuito.",
     "carousel": [
-      "PRESUPUESTO CERRADO",
+      "PRESUPUESTO TRANSPARENTE",
       "UN ÚNICO INTERLOCUTOR",
       "PLAZOS CUMPLIDOS",
       "ACABADOS DE CALIDAD",
@@ -216,7 +216,7 @@
       "cta": "Pedir presupuesto gratuito",
       "secondary_cta": "Ver servicios",
       "reviews": "Obras entregadas en Tordera y el Maresme",
-      "badge_title": "Presupuesto cerrado",
+      "badge_title": "Presupuesto transparente",
       "badge_sub": "Partida por partida",
       "image_alt": "Interior de una vivienda reformada por FERLO en Tordera"
     },
@@ -253,7 +253,7 @@
           "description": "Una sola persona coordina a todos los gremios y responde a tus dudas durante toda la obra."
         },
         {
-          "title": "Presupuesto cerrado",
+          "title": "Presupuesto transparente",
           "description": "Detallamos cada partida antes de empezar. Sin extras de última hora ni costes ocultos."
         },
         {
@@ -299,7 +299,7 @@
     },
     "cta": {
       "title": "CONTACTO",
-      "text": "Cuéntanos cómo es tu vivienda y qué quieres cambiar. Te damos un presupuesto cerrado y un calendario de obra.",
+      "text": "Cuéntanos cómo es tu vivienda y qué quieres cambiar. Te damos un presupuesto transparente y un calendario de obra.",
       "button": "Pedir presupuesto",
       "secondary": "Rellena el formulario"
     }
@@ -314,7 +314,7 @@
       "DISEÑO FUNCIONAL",
       "ACABADOS RESISTENTES",
       "MONTAJE LIMPIO",
-      "PRESUPUESTO CERRADO"
+      "PRESUPUESTO TRANSPARENTE"
     ],
     "hero": {
       "badge": "Tordera, Blanes y Maresme · Cocinas",
@@ -324,7 +324,7 @@
       "cta": "Pedir presupuesto gratuito",
       "secondary_cta": "Ver servicios",
       "reviews": "Cocinas reformadas en el Maresme y La Selva",
-      "badge_title": "Presupuesto cerrado",
+      "badge_title": "Presupuesto transparente",
       "badge_sub": "Partida por partida",
       "image_alt": "Cocina reformada por FERLO en Tordera"
     },
@@ -443,7 +443,7 @@
     },
     "cta": {
       "title": "CONTACTO",
-      "text": "Envíanos las medidas o una foto de tu cocina actual y te proponemos una distribución con presupuesto cerrado.",
+      "text": "Envíanos las medidas o una foto de tu cocina actual y te proponemos una distribución con presupuesto transparente.",
       "button": "Pedir presupuesto",
       "secondary": "Rellena el formulario"
     }
@@ -456,7 +456,7 @@
       "PLATO DE DUCHA",
       "SIN HUMEDADES",
       "MONTAJE LIMPIO",
-      "PRESUPUESTO CERRADO"
+      "PRESUPUESTO TRANSPARENTE"
     ],
     "hero": {
       "badge": "Tordera, Blanes y Lloret · Baños",
@@ -552,13 +552,13 @@
     "cta": {
       "title": "CONTACTO",
       "text": "Envíanos una foto de tu baño actual y te decimos qué se puede hacer, en cuánto tiempo y por cuánto.",
-      "description": "Presupuesto cerrado, sin compromiso y con plazo de obra por escrito.",
+      "description": "Presupuesto transparente, sin compromiso y con plazo de obra por escrito.",
       "button": "Pedir presupuesto"
     }
   },
   "footer": {
     "tagline": "TORDERA · CORREDOR GIRONA-BARCELONA",
-    "description": "Especialistas en construcción y reformas integrales en Tordera y el Maresme. Un solo interlocutor y presupuesto cerrado.",
+    "description": "Especialistas en construcción y reformas integrales en Tordera y el Maresme. Un solo interlocutor y presupuesto transparente.",
     "serveis_title": "Servicios",
     "empresa_title": "Empresa",
     "contacte_title": "Contacto",

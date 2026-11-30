@@ -5,11 +5,11 @@
     "badge": "Tordera · Corredor Girona-Barcelona",
     "title": "Obres que",
     "subtitle": "transformen espais.",
-    "description": "Especialistes en reformes integrals, cuines i banys a Tordera, Blanes, Lloret i rodalies. Un sol interlocutor, compliment de terminis i pressupost tancat.",
+    "description": "Especialistes en reformes integrals, cuines i banys a Tordera, Blanes, Lloret i rodalies. Un sol interlocutor, compliment de terminis i pressupost transparent.",
     "cta": "Demana pressupost gratuït",
     "secondary_cta": "Veure serveis",
     "stars_label": "Clients a Tordera, Blanes i Lloret",
-    "badge_title": "Pressupost tancat",
+    "badge_title": "Pressupost transparent",
     "badge_sub": "Sense sorpreses",
     "image_alt": "Equip de FERLO fent una reforma a Tordera",
     "note": "Primera visita sense compromís",
@@ -25,7 +25,7 @@
     "pressupost_cta": "Demana pressupost"
   },
   "carousel": [
-    "PRESSUPOST TANCAT",
+    "PRESSUPOST TRANSPARENT",
     "UN SOL INTERLOCUTOR",
     "TERMINIS COMPLITS",
     "ACABATS DE QUALITAT"
@@ -79,7 +79,7 @@
     "title": "SOBRE NOSALTRES",
     "heading": "Hola, som<br /><em>FERLO.</em>",
     "p1": "Som una empresa de construcció i reformes amb base a Tordera. Executem projectes integrals al corredor Girona-Barcelona: des d'un bany que s'ha quedat antic fins a un habitatge unifamiliar complet.",
-    "p2": "Cada obra té un responsable que coneix el projecte de principi a fi. Això significa una sola persona a qui preguntar, un pressupost tancat per partides i un cronograma que es compleix.",
+    "p2": "Cada obra té un responsable que coneix el projecte de principi a fi. Això significa una sola persona a qui preguntar, un pressupost transparent per partides i un cronograma que es compleix.",
     "stats": [
       {
         "num": "+10",
@@ -104,7 +104,7 @@
     "heading": "Per què confiar en <em>FERLO</em>",
     "items": [
       {
-        "title": "Pressupost tancat",
+        "title": "Pressupost transparent",
         "desc": "Sense ensurts ni costos ocults. El que pressupostem és el que pagues, detallat partida per partida."
       },
       {
@@ -152,7 +152,7 @@
       },
       {
         "q": "El pressupost inclou tots els gremis i materials?",
-        "a": "Sí, els nostres pressupostos són tancats i globals. Inclouen la mà d'obra de tots els gremis (paleteria, lampisteria, electricitat, pintura) i el subministrament dels materials acordats, sense sorpreses."
+        "a": "Sí, els nostres pressupostos són transparents i globals. Inclouen la mà d'obra de tots els gremis (paleteria, lampisteria, electricitat, pintura) i el subministrament dels materials acordats, sense sorpreses."
       },
       {
         "q": "Necessito permisos o llicència d'obres a Tordera o Blanes?",
@@ -202,7 +202,7 @@
     "meta_title": "Reformes Integrals a Tordera, Blanes i Lloret | FERLO",
     "meta_description": "Transformem el teu pis o casa amb un únic interlocutor. Reformes integrals al corredor Girona-Barcelona. Demana el teu pressupost gratuït.",
     "carousel": [
-      "PRESSUPOST TANCAT",
+      "PRESSUPOST TRANSPARENT",
       "UN SOL INTERLOCUTOR",
       "TERMINIS COMPLITS",
       "ACABATS DE QUALITAT",
@@ -216,7 +216,7 @@
       "cta": "Demana pressupost gratuït",
       "secondary_cta": "Veure serveis",
       "reviews": "Obres lliurades a Tordera i el Maresme",
-      "badge_title": "Pressupost tancat",
+      "badge_title": "Pressupost transparent",
       "badge_sub": "Partida per partida",
       "image_alt": "Interior d'un habitatge reformat per FERLO a Tordera"
     },
@@ -253,7 +253,7 @@
           "description": "Una sola persona coordina tots els gremis i respon als teus dubtes durant tota l'obra."
         },
         {
-          "title": "Pressupost tancat",
+          "title": "Pressupost transparent",
           "description": "Detallem cada partida abans de començar. Sense extres d'última hora ni costos ocults."
         },
         {
@@ -299,7 +299,7 @@
     },
     "cta": {
       "title": "CONTACTE",
-      "text": "Explica'ns com és el teu habitatge i què vols canviar. Et donem un pressupost tancat i un calendari d'obra.",
+      "text": "Explica'ns com és el teu habitatge i què vols canviar. Et donem un pressupost transparent i un calendari d'obra.",
       "button": "Demana pressupost",
       "secondary": "Omple el formulari"
     }
@@ -314,7 +314,7 @@
       "DISSENY FUNCIONAL",
       "ACABATS RESISTENTS",
       "MUNTATGE NET",
-      "PRESSUPOST TANCAT"
+      "PRESSUPOST TRANSPARENT"
     ],
     "hero": {
       "badge": "Tordera, Blanes i Maresme · Cuines",
@@ -324,7 +324,7 @@
       "cta": "Demana pressupost gratuït",
       "secondary_cta": "Veure serveis",
       "reviews": "Cuines reformades al Maresme i La Selva",
-      "badge_title": "Pressupost tancat",
+      "badge_title": "Pressupost transparent",
       "badge_sub": "Partida per partida",
       "image_alt": "Cuina reformada per FERLO a Tordera"
     },
@@ -443,7 +443,7 @@
     },
     "cta": {
       "title": "CONTACTE",
-      "text": "Envia'ns les mides o una foto de la teva cuina actual i et proposem una distribució amb pressupost tancat.",
+      "text": "Envia'ns les mides o una foto de la teva cuina actual i et proposem una distribució amb pressupost transparent.",
       "button": "Demana pressupost",
       "secondary": "Omple el formulari"
     }
@@ -456,7 +456,7 @@
       "PLAT DE DUTXA",
       "SENSE HUMITATS",
       "MUNTATGE NET",
-      "PRESSUPOST TANCAT"
+      "PRESSUPOST TRANSPARENT"
     ],
     "hero": {
       "badge": "Tordera, Blanes i Lloret · Banys",
@@ -552,13 +552,13 @@
     "cta": {
       "title": "CONTACTE",
       "text": "Envia'ns una foto del teu bany actual i et diem què s'hi pot fer, en quant de temps i per quant.",
-      "description": "Pressupost tancat, sense compromís i amb termini d'obra per escrit.",
+      "description": "Pressupost transparent, sense compromís i amb termini d'obra per escrit.",
       "button": "Demana pressupost"
     }
   },
   "footer": {
     "tagline": "TORDERA · CORREDOR GIRONA-BARCELONA",
-    "description": "Especialistes en construcció i reformes integrals a Tordera i el Maresme. Un sol interlocutor i pressupost tancat.",
+    "description": "Especialistes en construcció i reformes integrals a Tordera i el Maresme. Un sol interlocutor i pressupost transparent.",
     "serveis_title": "Serveis",
     "empresa_title": "Empresa",
     "contacte_title": "Contacte",
