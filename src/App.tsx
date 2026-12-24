@@ -394,7 +394,7 @@ export default function App() {
         .hero-copy h1 { font-family: 'Montserrat', sans-serif; font-size: clamp(40px, 5vw, 64px); font-weight: 700; line-height: 1.05; margin: 0; color: var(--color-ink); }
         .hero-copy h1 .hl { position: relative; color: var(--color-primary); white-space: nowrap; }
         .hero-copy h1 .hl::after { content: ''; position: absolute; left: 1%; right: 0; bottom: 3px; height: 8px; z-index: -1; border-radius: 99px; background: rgba(132,114,97,0.2); transform: rotate(-1deg); }
-        .hero-copy p { max-width: 600px; margin: 28px 0 0; font-size: 19px; line-height: 1.7; color: var(--color-muted); }
+        .hero-copy p { max-width: 600px; margin: 28px 0 0; font-size: 19px; line-height: 1.7; color: var(--color-ink); }
         .hero-actions { display: flex; gap: 12px; margin-top: 36px; flex-wrap: wrap; }
         @media (max-width: 900px) {
           .hero { flex-direction: column; align-items: stretch; min-height: 0; padding: 104px 0 56px; }
