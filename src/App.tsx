@@ -319,6 +319,15 @@ export default function App() {
 
       {/* HERO - Split layout (port de Figma Make) */}
       <section id="inici" className="hero">
+        <img
+          className="hero-bg"
+          src={IMAGES.heroHome}
+          alt={t('hero.image_alt')}
+          fetchPriority="high"
+          width={1200}
+          height={800}
+          decoding="async"
+        />
         <div className="hero-outer">
           <div className="hero-grid">
             <div className="hero-copy">
@@ -339,6 +348,13 @@ export default function App() {
 
               <span className="hero-eyebrow">{t('hero.badge')}</span>
 
+              <div className="hero-brand" aria-label="FERLO Construcciones">
+                <span className="hero-brand-name">FERLO</span>
+                <span className="hero-brand-sub" aria-hidden="true">
+                  {'CONSTRUCCIONES'.split('').map((letter, i) => <span key={i}>{letter}</span>)}
+                </span>
+              </div>
+
               <h1>
                 {t('hero.title')}{' '}
                 <span className="hl">{t('hero.subtitle').split(' ')[0]}</span>{' '}
@@ -354,73 +370,42 @@ export default function App() {
                   {t('hero.cta')}
                   <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><path d="M5 12h14M14 7l5 5-5 5"/></svg>
                 </a>
-                <a href="#serveis" style={{ minHeight: 52, padding: '0 25px', display: 'inline-flex', alignItems: 'center', justifyContent: 'center', gap: 10, borderRadius: 999, fontSize: 14, fontWeight: 600, border: '1px solid rgba(10,10,10,0.22)', background: 'transparent', color: 'var(--color-ink)', textDecoration: 'none', transition: 'border 0.2s, color 0.2s' }}
+                <a href="#serveis" style={{ minHeight: 52, padding: '0 25px', display: 'inline-flex', alignItems: 'center', justifyContent: 'center', gap: 10, borderRadius: 999, fontSize: 14, fontWeight: 600, border: '1px solid rgba(10,10,10,0.22)', background: '#FFFFFF', color: 'var(--color-ink)', boxShadow: '0 8px 20px rgba(0,0,0,0.06)', textDecoration: 'none', transition: 'border 0.2s, color 0.2s' }}
                   onMouseEnter={e => { e.currentTarget.style.borderColor = 'var(--color-primary)'; e.currentTarget.style.color = 'var(--color-primary-dark)'; }}
                   onMouseLeave={e => { e.currentTarget.style.borderColor = 'rgba(10,10,10,0.22)'; e.currentTarget.style.color = 'var(--color-ink)'; }}>
                   {t('hero.secondary_cta')}
                 </a>
               </div>
-
-              <div className="hero-note">
-                <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><path d="m5 12 4 4L19 6"/></svg></span>
-                {t('hero.note')}
-              </div>
-            </div>
-
-            <div className="hero-visual">
-              <img
-                src={IMAGES.heroHome}
-                alt={t('hero.image_alt')}
-                fetchPriority="high"
-                width={1200}
-                height={800}
-                decoding="async"
-              />
-              <div className="hero-project-badge">
-                <span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M12 3 5 6v5c0 4.8 2.8 8.2 7 10 4.2-1.8 7-5.2 7-10V6l-7-3Z"/><path d="m9 12 2 2 4-4"/></svg></span>
-                <div><small>{t('hero.badge_sub')}</small><strong>{t('hero.badge_title')}</strong></div>
-              </div>
-              <div className="hero-stamp"><strong>+10</strong><span>{t('hero.stamp_label')}</span></div>
             </div>
           </div>
         </div>
       </section>
       <style>{`
         .hero { position: relative; display: flex; align-items: center; min-height: 82vh; padding: 104px 0 72px; overflow: hidden; }
-        .hero-outer { width: 100%; }
-        .hero-grid { position: relative; z-index: 1; width: 100%; max-width: 1200px; margin: 0 auto; padding: 0 24px; display: grid; grid-template-columns: 0.9fr 1.1fr; gap: 72px; align-items: center; }
-        .hero-copy .hero-eyebrow { display: block; color: var(--color-primary); font-size: 13px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: 28px; }
+        .hero-bg { position: absolute; inset: 0; z-index: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 42%; filter: saturate(0.9) sepia(0.03); }
+        .hero::after { content: ''; position: absolute; inset: 0; z-index: 1; pointer-events: none; background: linear-gradient(90deg, rgba(247,244,241,0.93) 0%, rgba(247,244,241,0.82) 30%, rgba(247,244,241,0.4) 46%, rgba(247,244,241,0.05) 62%, rgba(247,244,241,0) 80%); }
+        .hero-outer { position: relative; z-index: 2; width: 100%; }
+        .hero-grid { width: 100%; max-width: 1200px; margin: 0 auto; padding: 0 24px; display: grid; grid-template-columns: 1fr; align-items: center; }
+        .hero-copy { max-width: 620px; }
+        .hero-copy .hero-eyebrow { display: block; color: var(--color-primary); font-size: 13px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: 16px; }
+        .hero-brand { display: inline-flex; flex-direction: column; align-items: stretch; width: fit-content; margin-bottom: 22px; font-family: 'Montserrat', sans-serif; font-size: clamp(56px, 7.5vw, 96px); line-height: 1; }
+        .hero-brand-name { color: #94806F; font-weight: 800; letter-spacing: 0.04em; line-height: 0.95; white-space: nowrap; }
+        .hero-brand-sub { display: flex; justify-content: space-between; margin-top: 7px; padding-right: 1px; color: var(--color-ink); font-size: 0.32em; font-weight: 300; font-style: italic; line-height: 1; white-space: nowrap; }
         .hero-copy h1 { font-family: 'Montserrat', sans-serif; font-size: clamp(40px, 5vw, 64px); font-weight: 700; line-height: 1.05; margin: 0; color: var(--color-ink); }
         .hero-copy h1 .hl { position: relative; color: var(--color-primary); white-space: nowrap; }
         .hero-copy h1 .hl::after { content: ''; position: absolute; left: 1%; right: 0; bottom: 3px; height: 8px; z-index: -1; border-radius: 99px; background: rgba(132,114,97,0.2); transform: rotate(-1deg); }
         .hero-copy p { max-width: 600px; margin: 28px 0 0; font-size: 19px; line-height: 1.7; color: var(--color-muted); }
         .hero-actions { display: flex; gap: 12px; margin-top: 36px; flex-wrap: wrap; }
-        .hero-note { display: flex; align-items: center; gap: 9px; margin-top: 20px; color: var(--color-muted); font-size: 13px; }
-        .hero-note span { display: grid; place-items: center; width: 24px; height: 24px; color: #fff; background: var(--color-primary); border-radius: 50%; flex-shrink: 0; }
-        .hero-visual { position: relative; height: 650px; }
-        .hero-visual > img { width: 100%; height: 100%; object-fit: cover; border-radius: 180px 16px 16px 16px; filter: saturate(0.78) sepia(0.05); display: block; }
-        .hero-visual::after { content: ''; position: absolute; inset: 0; pointer-events: none; border-radius: 180px 16px 16px 16px; background: linear-gradient(180deg, transparent 65%, rgba(50,36,25,0.16)); }
-        .hero-project-badge { position: absolute; z-index: 2; left: -38px; bottom: 48px; display: flex; gap: 13px; align-items: center; padding: 14px 20px 14px 14px; border-radius: 16px; background: rgba(247,244,241,0.82); border: 1px solid rgba(255,255,255,0.65); backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px); box-shadow: var(--shadow-md); }
-        .hero-project-badge > span { width: 44px; height: 44px; display: grid; place-items: center; color: #fff; background: var(--color-primary); border-radius: 50%; flex-shrink: 0; }
-        .hero-project-badge div { display: flex; flex-direction: column; }
-        .hero-project-badge small { color: var(--color-muted); font-size: 10px; text-transform: uppercase; letter-spacing: 0.08em; }
-        .hero-project-badge strong { margin-top: 4px; font-size: 14px; color: var(--color-ink); }
-        .hero-stamp { position: absolute; z-index: 3; right: -25px; top: 42px; width: 120px; height: 120px; display: grid; place-content: center; text-align: center; color: #fff; border-radius: 50%; background: var(--color-primary); box-shadow: var(--shadow-md); transform: rotate(7deg); }
-        .hero-stamp strong { font-size: 29px; line-height: 1; }
-        .hero-stamp span { margin-top: 5px; font-size: 9px; line-height: 1.3; letter-spacing: 0.08em; text-transform: uppercase; max-width: 90px; }
         @media (max-width: 900px) {
-          .hero { min-height: 0; padding: 104px 0 56px; }
-          .hero-grid { grid-template-columns: 1fr; gap: 44px; }
-          .hero-copy .hero-eyebrow { margin-bottom: 20px; }
+          .hero { flex-direction: column; align-items: stretch; min-height: 0; padding: 104px 0 56px; }
+          .hero-bg { object-position: 78% 50%; }
+          .hero::after { background: linear-gradient(180deg, rgba(247,244,241,0.66) 0%, rgba(247,244,241,0.42) 48%, rgba(247,244,241,0.24) 100%); }
+          .hero-copy { max-width: none; }
+          .hero-copy .hero-eyebrow { margin-bottom: 14px; }
+          .hero-brand { margin-bottom: 18px; }
           .hero-copy p { margin-top: 20px; font-size: 16px; }
           .hero-actions { flex-direction: column; }
           .hero-actions a { width: 100%; }
-          .hero-note { justify-content: center; }
-          .hero-visual { width: 100%; height: 430px; }
-          .hero-visual > img, .hero-visual::after { border-radius: 72px 14px 14px 14px; }
-          .hero-stamp { right: -6px; top: -25px; width: 96px; height: 96px; }
-          .hero-stamp strong { font-size: 24px; }
-          .hero-project-badge { left: 12px; right: 12px; bottom: 14px; }
         }
       `}</style>
 
